@@ -16,3 +16,5 @@ CUSTOMIZE
 - Update contact and social links in index.html if they change.
 
 This is a static HTML/CSS website with a small JavaScript snippet for the mobile navigation menu.
+
+// Make this a live website in github pages
